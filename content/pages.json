@@ -1538,7 +1538,7 @@
   },
   {
     "id": "pg-98",
-    "path": "/iaas-infrastructure-as-a-service",
+    "path": "/cloud/iaas-infrastructure-as-a-service",
     "type": "service",
     "title": "IaaS | Infrastructure as a Service | Data Security & Management | PRO IT",
     "seoTitle": "IaaS | Infrastructure as a Service | Data Security & Management | PRO IT",
@@ -1549,7 +1549,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:04.582Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:04.582Z",
+    "updatedAt": "2026-12-18T05:51:03.919Z",
     "updatedBy": "derek"
   },
   {
