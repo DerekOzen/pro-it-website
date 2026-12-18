@@ -1906,7 +1906,7 @@
   },
   {
     "id": "pg-121",
-    "path": "/network-cabling",
+    "path": "/infrastructure-services/network-cabling",
     "type": "service",
     "title": "Network Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
     "seoTitle": "Network Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
@@ -1917,7 +1917,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:55:43.793Z",
     "updatedBy": "derek"
   },
   {
