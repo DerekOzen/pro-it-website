@@ -1474,7 +1474,7 @@
   },
   {
     "id": "pg-94",
-    "path": "/cloud-storage",
+    "path": "/cloud/cloud-storage",
     "type": "service",
     "title": "Storage Cloud | Enterprise Storage Technology | PRO IT Pty Ltd",
     "seoTitle": "Storage Cloud | Enterprise Storage Technology | PRO IT Pty Ltd",
@@ -1485,7 +1485,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:04.582Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:04.582Z",
+    "updatedAt": "2026-12-18T05:51:24.576Z",
     "updatedBy": "derek"
   },
   {
