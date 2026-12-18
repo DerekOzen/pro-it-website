@@ -1826,7 +1826,7 @@
   },
   {
     "id": "pg-116",
-    "path": "/automation-security",
+    "path": "/infrastructure-services/automation-security",
     "type": "service",
     "title": "Automation & Security | Business Automation & Security Systems | PRO IT",
     "seoTitle": "Automation & Security | Business Automation & Security Systems | PRO IT",
@@ -1837,7 +1837,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:54:18.505Z",
     "updatedBy": "derek"
   },
   {
