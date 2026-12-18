@@ -1890,7 +1890,7 @@
   },
   {
     "id": "pg-120",
-    "path": "/fibre-cabling",
+    "path": "/infrastructure-services/fibre-cabling",
     "type": "service",
     "title": "Fibre Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
     "seoTitle": "Fibre Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
@@ -1901,7 +1901,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:55:23.784Z",
     "updatedBy": "derek"
   },
   {
