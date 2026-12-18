@@ -2178,7 +2178,7 @@
   },
   {
     "id": "pg-138",
-    "path": "/managed-it-servicesmanaged-servers",
+    "path": "/managed-it-services/managed-servers",
     "type": "service",
     "title": "Managed Servers | IT Managed & Dedicated Servers | PRO IT Pty Ltd",
     "seoTitle": "Managed Servers | IT Managed & Dedicated Servers | PRO IT Pty Ltd",
@@ -2189,7 +2189,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:39:50.147Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:46:19.503Z",
+    "updatedAt": "2026-12-18T05:46:39.274Z",
     "updatedBy": "derek"
   },
   {
