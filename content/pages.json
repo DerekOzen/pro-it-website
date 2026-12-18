@@ -1730,7 +1730,7 @@
   },
   {
     "id": "pg-110",
-    "path": "/colocation",
+    "path": "/data-centre/colocation",
     "type": "service",
     "title": "Colocation | Managed IT Data Centre | Business Services | PRO IT",
     "seoTitle": "Colocation | Managed IT Data Centre | Business Services | PRO IT",
@@ -1741,7 +1741,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:35.077Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:35.077Z",
+    "updatedAt": "2026-12-18T05:49:24.742Z",
     "updatedBy": "derek"
   },
   {
