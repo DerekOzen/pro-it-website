@@ -1490,7 +1490,7 @@
   },
   {
     "id": "pg-95",
-    "path": "/hosted-exchange",
+    "path": "/cloud/hosted-exchange",
     "type": "service",
     "title": "Hosted Exchange | Business Exchange Server Hosting | PRO IT PTY LTD",
     "seoTitle": "Hosted Exchange | Business Exchange Server Hosting | PRO IT PTY LTD",
@@ -1501,7 +1501,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:04.582Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:04.582Z",
+    "updatedAt": "2026-12-18T05:53:00.095Z",
     "updatedBy": "derek"
   },
   {
