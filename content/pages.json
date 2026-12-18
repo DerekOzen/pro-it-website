@@ -1746,7 +1746,7 @@
   },
   {
     "id": "pg-111",
-    "path": "/data-centre-infrastructure-management",
+    "path": "/data-centre/data-centre-infrastructure-management",
     "type": "service",
     "title": "Data Centre Infrastructure Management | Affordable Class‎ | PRO IT",
     "seoTitle": "Data Centre Infrastructure Management | Affordable Class‎ | PRO IT",
@@ -1757,7 +1757,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:35.077Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:35.077Z",
+    "updatedAt": "2026-12-18T05:50:53.580Z",
     "updatedBy": "derek"
   },
   {
