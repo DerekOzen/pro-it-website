@@ -65,7 +65,7 @@
   },
   {
     "id": "pg-5",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "PRO IT | Managed IT Services | Managed IT Support | 24x7 IT Support",
     "seoTitle": "PRO IT | Managed IT Services | Managed IT Support | 24x7 IT Support",
@@ -73,11 +73,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T05:36:23.576Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:36:23.576Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T05:40:28.714Z",
+    "updatedBy": "derek",
+    "isHome": true
   },
   {
     "id": "pg-6",
