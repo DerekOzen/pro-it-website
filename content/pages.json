@@ -1634,7 +1634,7 @@
   },
   {
     "id": "pg-104",
-    "path": "/cisco-webex-meetings",
+    "path": "/communications/cisco-webex-meetings",
     "type": "service",
     "title": "Cisco Webex Meetings | Webex Video Conferencing | PRO IT",
     "seoTitle": "Cisco Webex Meetings | Webex Video Conferencing | PRO IT",
@@ -1645,7 +1645,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:19.086Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:19.086Z",
+    "updatedAt": "2026-12-18T05:56:14.386Z",
     "updatedBy": "derek"
   },
   {
