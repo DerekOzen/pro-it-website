@@ -1650,7 +1650,7 @@
   },
   {
     "id": "pg-105",
-    "path": "/hosted-ip-pbx",
+    "path": "/communications/hosted-ip-pbx",
     "type": "service",
     "title": "Hosted IP PBX Phone Systems for Business | VoIP System | PRO IT",
     "seoTitle": "Hosted IP PBX Phone Systems for Business | VoIP System | PRO IT",
@@ -1661,7 +1661,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:19.086Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:19.086Z",
+    "updatedAt": "2026-12-18T05:56:44.208Z",
     "updatedBy": "derek"
   },
   {
