@@ -1666,7 +1666,7 @@
   },
   {
     "id": "pg-106",
-    "path": "/ip-pbx",
+    "path": "/communications/ip-pbx",
     "type": "service",
     "title": "IP PBX Business Phone Systems | VoIP Phone System | PRO IT",
     "seoTitle": "IP PBX Business Phone Systems | VoIP Phone System | PRO IT",
@@ -1677,7 +1677,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:19.086Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:19.086Z",
+    "updatedAt": "2026-12-18T05:56:34.105Z",
     "updatedBy": "derek"
   },
   {
