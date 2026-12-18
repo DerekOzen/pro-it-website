@@ -1986,7 +1986,7 @@
   },
   {
     "id": "pg-126",
-    "path": "/desktop-security",
+    "path": "/it-security/desktop-security",
     "type": "service",
     "title": "Desktop Security | Business Security Prevention & Detection | PRO IT",
     "seoTitle": "Desktop Security | Business Security Prevention & Detection | PRO IT",
@@ -1997,7 +1997,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:39:03.810Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:39:03.810Z",
+    "updatedAt": "2026-12-18T05:53:29.889Z",
     "updatedBy": "derek"
   },
   {
