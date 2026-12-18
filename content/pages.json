@@ -1698,7 +1698,7 @@
   },
   {
     "id": "pg-108",
-    "path": "/voip-phone-systems-internet",
+    "path": "/communications/voip-phone-systems-internet",
     "type": "service",
     "title": "VoIP Phone Systems & Internet | VoIP Tools & Communications | PRO IT",
     "seoTitle": "VoIP Phone Systems & Internet | VoIP Tools & Communications | PRO IT",
@@ -1709,7 +1709,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:19.086Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:19.086Z",
+    "updatedAt": "2026-12-18T05:57:14.277Z",
     "updatedBy": "derek"
   },
   {
