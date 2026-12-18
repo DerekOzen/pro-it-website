@@ -1602,7 +1602,7 @@
   },
   {
     "id": "pg-102",
-    "path": "/public-cloud",
+    "path": "/cloud/public-cloud",
     "type": "service",
     "title": "Public Cloud | Enterprise Storage Solutions | Managed Cloud | PRO IT",
     "seoTitle": "Public Cloud | Enterprise Storage Solutions | Managed Cloud | PRO IT",
@@ -1613,7 +1613,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:04.582Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:04.582Z",
+    "updatedAt": "2026-12-18T05:52:49.860Z",
     "updatedBy": "derek"
   },
   {
