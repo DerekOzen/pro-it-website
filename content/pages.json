@@ -1778,7 +1778,7 @@
   },
   {
     "id": "pg-113",
-    "path": "/relocation",
+    "path": "/data-centre/relocation",
     "type": "service",
     "title": "Relocation and Fitout | Data Centres & Servers Relocation | PRO IT",
     "seoTitle": "Relocation and Fitout | Data Centres & Servers Relocation | PRO IT",
@@ -1789,7 +1789,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:35.077Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:35.077Z",
+    "updatedAt": "2026-12-18T05:50:43.153Z",
     "updatedBy": "derek"
   },
   {
