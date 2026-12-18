@@ -2034,7 +2034,7 @@
   },
   {
     "id": "pg-129",
-    "path": "/server-infrastructure",
+    "path": "/it-security/server-infrastructure",
     "type": "service",
     "title": "Server Infrastructure | Management, Monitoring & Protection | PRO IT",
     "seoTitle": "Server Infrastructure | Management, Monitoring & Protection | PRO IT",
@@ -2045,7 +2045,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:39:03.810Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:39:03.810Z",
+    "updatedAt": "2026-12-18T05:53:50.519Z",
     "updatedBy": "derek"
   },
   {
