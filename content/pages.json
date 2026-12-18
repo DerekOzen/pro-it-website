@@ -2146,7 +2146,7 @@
   },
   {
     "id": "pg-136",
-    "path": "/managed-network-services",
+    "path": "/managed-it-services/managed-network-services",
     "type": "service",
     "title": "Managed Network Services | Effective Managed Networks | PRO IT",
     "seoTitle": "Managed Network Services | Effective Managed Networks | PRO IT",
@@ -2157,7 +2157,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:39:50.147Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:39:50.147Z",
+    "updatedAt": "2026-12-18T05:48:15.679Z",
     "updatedBy": "derek"
   },
   {
