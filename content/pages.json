@@ -1586,7 +1586,7 @@
   },
   {
     "id": "pg-101",
-    "path": "/private-hosted-cloud",
+    "path": "/cloud/private-hosted-cloud",
     "type": "service",
     "title": "Private Hosted Cloud | Managed Private Hosted Cloud Solutions | PRO IT",
     "seoTitle": "Private Hosted Cloud | Managed Private Hosted Cloud Solutions | PRO IT",
@@ -1597,7 +1597,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:04.582Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:04.582Z",
+    "updatedAt": "2026-12-18T05:51:34.042Z",
     "updatedBy": "derek"
   },
   {
