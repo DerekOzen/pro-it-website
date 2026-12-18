@@ -1858,7 +1858,7 @@
   },
   {
     "id": "pg-118",
-    "path": "/data-cabling",
+    "path": "/infrastructure-services/data-cabling",
     "type": "service",
     "title": "Data Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
     "seoTitle": "Data Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
@@ -1869,7 +1869,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:55:14.277Z",
     "updatedBy": "derek"
   },
   {
