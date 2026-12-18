@@ -1842,7 +1842,7 @@
   },
   {
     "id": "pg-117",
-    "path": "/cctv-system",
+    "path": "/infrastructure-services/cctv-system",
     "type": "service",
     "title": "CCTV System & Maintenance | Cameras & Security System | PRO IT",
     "seoTitle": "CCTV System & Maintenance | Cameras & Security System | PRO IT",
@@ -1853,7 +1853,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:56:04.332Z",
     "updatedBy": "derek"
   },
   {
