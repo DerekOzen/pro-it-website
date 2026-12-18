@@ -157,8 +157,9 @@
     "status": "published",
     "createdAt": "2026-12-18T05:36:23.576Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:59:52.301Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-18T06:01:52.528Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-12",
