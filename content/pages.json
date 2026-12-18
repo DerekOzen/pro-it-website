@@ -1570,7 +1570,7 @@
   },
   {
     "id": "pg-100",
-    "path": "/private-cloud",
+    "path": "/cloud/private-cloud",
     "type": "service",
     "title": "Private Cloud | On-Premises as-a-Service & IT Management | PRO IT",
     "seoTitle": "Private Cloud | On-Premises as-a-Service & IT Management | PRO IT",
@@ -1581,7 +1581,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:04.582Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:04.582Z",
+    "updatedAt": "2026-12-18T05:51:55.048Z",
     "updatedBy": "derek"
   },
   {
