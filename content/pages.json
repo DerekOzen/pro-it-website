@@ -1922,7 +1922,7 @@
   },
   {
     "id": "pg-122",
-    "path": "/office-cabling",
+    "path": "/infrastructure-services/office-cabling",
     "type": "service",
     "title": "Office Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
     "seoTitle": "Office Cabling Solutions | Structured Cabling System | PRO IT Pty Ltd",
@@ -1933,7 +1933,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:55:33.864Z",
     "updatedBy": "derek"
   },
   {
