@@ -1954,7 +1954,7 @@
   },
   {
     "id": "pg-124",
-    "path": "/structured-cabling",
+    "path": "/infrastructure-services/structured-cabling",
     "type": "service",
     "title": "Structured Cabling | Data | Network | Fibre | Office | Pro IT",
     "seoTitle": "Structured Cabling | Data | Network | Fibre | Office | Pro IT",
@@ -1965,7 +1965,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:54:09.037Z",
     "updatedBy": "derek"
   },
   {
