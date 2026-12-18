@@ -1938,7 +1938,7 @@
   },
   {
     "id": "pg-123",
-    "path": "/radio-frequency-identification",
+    "path": "/infrastructure-services/radio-frequency-identification",
     "type": "service",
     "title": "Radio Frequency Identification | Labels, Tags and Readers | PRO IT",
     "seoTitle": "Radio Frequency Identification | Labels, Tags and Readers | PRO IT",
@@ -1949,7 +1949,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:55:54.064Z",
     "updatedBy": "derek"
   },
   {
