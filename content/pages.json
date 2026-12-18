@@ -1874,7 +1874,7 @@
   },
   {
     "id": "pg-119",
-    "path": "/electrical-cabling",
+    "path": "/infrastructure-services/electrical-cabling",
     "type": "service",
     "title": "Electrical Services | Commercial Electrical Services | PRO IT Pty Ltd",
     "seoTitle": "Electrical Services | Commercial Electrical Services | PRO IT Pty Ltd",
@@ -1885,7 +1885,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:48.664Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:48.664Z",
+    "updatedAt": "2026-12-18T05:55:04.445Z",
     "updatedBy": "derek"
   },
   {
