@@ -1762,7 +1762,7 @@
   },
   {
     "id": "pg-112",
-    "path": "/dedicated-servers",
+    "path": "/data-centre/dedicated-servers",
     "type": "service",
     "title": "Dedicated Servers | Data Centre Managed Support | PRO IT",
     "seoTitle": "Dedicated Servers | Data Centre Managed Support | PRO IT",
@@ -1773,7 +1773,7 @@
     "status": "draft",
     "createdAt": "2026-12-18T05:38:35.077Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T05:38:35.077Z",
+    "updatedAt": "2026-12-18T05:50:33.086Z",
     "updatedBy": "derek"
   },
   {
